@@ -1,9 +1,9 @@
-public class test{
+public class test {
 
-        public static void main(String[] args){
+    public static void main(String[] args) {
 
-          system.out.println("hello jenkins");
-                 system.out.println("helloooooo jenkins");
+        System.out.println("hello jenkins");
+        System.out.println("helloooooo jenkins");
 
-        }}
-          
+    }
+}
